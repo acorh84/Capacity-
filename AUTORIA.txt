@@ -1,0 +1,7 @@
+Obra: Planeación de capacidad · Muestra de proyecto
+Autor: Pedro Loya
+Fecha de la versión: 2026-12-10
+Huella SHA-256 de index.html:
+350490d05e980ca578c1dd84a9289e1e26257e15014a90c07d6503c2306986ce
+
+Conserve este archivo y el historial de commits como evidencia de autoría y fecha.

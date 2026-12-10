@@ -1,0 +1,5 @@
+Copyright (c) 2026 Pedro Loya. Todos los derechos reservados.
+
+Esta obra se comparte únicamente como muestra de proyecto para revisión.
+No se concede licencia para copiarla, modificarla, redistribuirla ni usarla
+con fines comerciales sin autorización escrita del autor.
